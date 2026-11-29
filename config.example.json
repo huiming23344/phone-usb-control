@@ -1,0 +1,10 @@
+{
+  "android": {
+    "serial": null
+  },
+  "ios": {
+    "device": "<IPHONE_UDID>",
+    "xctestrun": "<ABSOLUTE_PATH_TO_XCTESTRUN>",
+    "usbmux_module": null
+  }
+}

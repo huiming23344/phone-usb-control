@@ -1,0 +1,4 @@
+interface:
+  display_name: "手机 USB 操作"
+  short_description: "通过 USB 操作已授权的 Android 和 iPhone"
+  default_prompt: "使用 $phone-usb-control 检查并操作我已授权的 USB 手机。"

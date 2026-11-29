@@ -1,0 +1,9 @@
+config.local.json
+local-notes.md
+__pycache__/
+*.py[cod]
+*.xctestrun
+*.mobileprovision
+*.xcresult/
+*.log
+.DS_Store
